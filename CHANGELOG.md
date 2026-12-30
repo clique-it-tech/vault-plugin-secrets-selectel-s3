@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.5.3](https://github.com/clique-it-tech/vault-plugin-secrets-selectel-s3/compare/v1.5.2...v1.5.3) (2026-12-30)
+
+### Dependencies
+
+* Update Vault SDK to v0.26.0 and AWS SDK for Go to v1.51.2 and refresh transitive dependencies.
+
 ## [1.5.2](https://github.com/clique-it-tech/vault-plugin-secrets-selectel-s3/compare/v1.5.1...v1.5.2) (2026-12-30)
 
 
