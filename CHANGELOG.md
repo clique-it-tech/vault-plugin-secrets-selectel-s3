@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.2](https://github.com/clique-it-tech/vault-plugin-secrets-selectel-s3/compare/v1.5.1...v1.5.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update Go to 1.26.12 and dependencies, drop Renovate ([#19](https://github.com/clique-it-tech/vault-plugin-secrets-selectel-s3/issues/19)) ([3f02a43](https://github.com/clique-it-tech/vault-plugin-secrets-selectel-s3/commit/3f02a43bc39c27534ddbdc76b41c8f9b2bb41551))
+
 ## [1.5.1](https://github.com/clique-it-tech/vault-plugin-secrets-selectel-s3/compare/v1.5.0...v1.5.1) (2026-11-04)
 
 
